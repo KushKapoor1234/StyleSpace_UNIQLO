@@ -117,6 +117,7 @@ Model Checkpoints:-https://drive.google.com/drive/folders/16TuKl3-vgtnLhyMu5OpwL
 ---
 
 ### Contributors
+- KushKapoor1234 Kush Kapoor
 - nahmahn Naman Jain
 - ghostiee-11 Aman Kumar
 - Prisha8 Prisha Gulati
