@@ -5,7 +5,7 @@ StyleSphere is a state-of-the-art multimodal AI-powered fashion assistant and vi
 
 ---
 ## Demo 
-- https://youtu.be/Cubr62y-uS4
+- https://youtu.be/Ww1Yxc8R4JY
   
 ##  Core Modules Overview
 
